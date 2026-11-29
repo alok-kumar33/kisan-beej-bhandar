@@ -6,7 +6,7 @@ Live demo: [https://kisan-beej-bhandar.onrender.com/login](https://kisan-beej-bh
 - Username : admin
 - Password : admin
 
- This is just a demo and tested live website and more features with additional security has been added to the actual product which is non disclosable.
+ This is just a demo and tested live website. More features with additional security has been added to the actual product which is non disclosable.
 
 
 ## Features
