@@ -5,7 +5,7 @@ A full-stack Point-of-Sale and inventory management system built for a local who
 Live demo: [https://kisan-beej-bhandar.onrender.com/login](https://kisan-beej-bhandar.onrender.com/login) (note: free-tier instance may take ~110s to wake up on first load)   Use the following credentials:
 - Username : admin
 - Password : admin
-to acess the admin portal . This is just a demo and tested live website and more features with additional security has been added to the actual product which is non disclosable.
+- to acess the admin portal . This is just a demo and tested live website and more features with additional security has been added to the actual product which is non disclosable.
 
 
 ## Features
