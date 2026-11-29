@@ -2,10 +2,11 @@
 
 A full-stack Point-of-Sale and inventory management system built for a local wholesale/retail agricultural shop, replacing manual ledger-and-notebook record-keeping with a digital workflow covering inventory, billing, sales, returns, and customer credit tracking.
 
-Live demo: [https://kisan-beej-bhandar.onrender.com/login](https://kisan-beej-bhandar.onrender.com/login) (note: free-tier instance may take ~110s to wake up on first load)   Use the following credentials:
+Live demo: [https://kisan-beej-bhandar.onrender.com/login](https://kisan-beej-bhandar.onrender.com/login) (note: free-tier instance may take ~110s to wake up on first load)   Use the following credentials to acess the admin portal:
 - Username : admin
 - Password : admin
-- to acess the admin portal . This is just a demo and tested live website and more features with additional security has been added to the actual product which is non disclosable.
+
+ This is just a demo and tested live website and more features with additional security has been added to the actual product which is non disclosable.
 
 
 ## Features
